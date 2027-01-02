@@ -1,7 +1,7 @@
 # PMIS-Internship-Assignment
 
 **Overview**
-This repository contains three end-to-end Exploratory Data Analysis (EDA) projects completed for my PMIS internship assignment. Each project covers data exploration, systematic data cleaning, NumPy statistical analysis, Pandas multi-dimensional aggregations, custom Matplotlib visualizations, and analytical reporting.
+This repository contains four end-to-end Exploratory Data Analysis (EDA) projects completed for my PMIS internship assignment. Each project covers data exploration, systematic data cleaning, NumPy statistical analysis, Pandas multi-dimensional aggregations, custom Matplotlib visualizations, and analytical reporting.
 
 
 **Projects Included**
@@ -17,3 +17,7 @@ This repository contains three end-to-end Exploratory Data Analysis (EDA) projec
 3. Netflix Movies & TV Shows Analysis
 • Dataset: Netflix Movies and TV Shows (netflix_titles.csv)
 • Gist: Investigates Netflix's streaming catalogue to evaluate yearly content growth, the split between movies and TV shows, top content-producing countries, runtime and season distributions, popular genres, and maturity ratings.
+
+4. Brazilian E-Commerce Sales & Delivery Analysis
+• Dataset:  https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce *(multi-table relational dataset; cleaned order-level dataset included as `olist_orders_cleaned.zip`)*
+• Gist: Combines 7 relational e-commerce tables (~100,000 orders) using validated joins to analyze monthly revenue growth, regional sales and delivery performance, the impact of shipping delays on customer review scores, payment installment trends, RFM customer segmentation, and monthly cohort retention.
